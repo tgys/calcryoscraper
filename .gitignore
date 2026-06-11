@@ -1,6 +1,13 @@
 node_modules/
+# Standalone snapshot repo (nested git in blog-tesko-io/)
+blog-tesko-io/
 *.log
 *.pem
 *.tar.gz
 *.tar.gz_
 *.zip
+
+# Credentials — never commit
+credentials.js
+.env
+.env.*
